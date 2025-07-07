@@ -8853,7 +8853,7 @@ __metadata:
     typescript-eslint: "npm:^8.14.0"
     viem: "npm:^2.21.47"
     winston: "npm:^3.17.0"
-    zod: "npm:^3.23.8"
+    zod: "npm:^3.25.74"
   languageName: unknown
   linkType: soft
 
@@ -10304,9 +10304,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zod@npm:^3.23.8":
-  version: 3.23.8
-  resolution: "zod@npm:3.23.8"
-  checksum: 10/846fd73e1af0def79c19d510ea9e4a795544a67d5b34b7e1c4d0425bf6bfd1c719446d94cdfa1721c1987d891321d61f779e8236fde517dc0e524aa851a6eff1
+"zod@npm:^3.25.74":
+  version: 3.25.74
+  resolution: "zod@npm:3.25.74"
+  checksum: 10/2db3efb6ed77996c880486bf966419e3d611808a5972f7f7da599b01f7af55393facee5f6dba1be626a052985b8dbc3c151efc3ee62832067b788946aebd0364
   languageName: node
   linkType: hard
