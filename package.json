@@ -55,7 +55,7 @@
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1",
     "semver": "^7.6.3",
-    "typeorm": "^0.3.20",
+    "typeorm": "^0.3.26",
     "viem": "^2.21.47",
     "winston": "^3.17.0",
     "zod": "^3.23.8"
