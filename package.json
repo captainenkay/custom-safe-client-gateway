@@ -58,7 +58,7 @@
     "typeorm": "^0.3.20",
     "viem": "^2.21.47",
     "winston": "^3.17.0",
-    "zod": "^3.23.8"
+    "zod": "^4.1.11"
   },
   "devDependencies": {
     "@faker-js/faker": "^9.2.0",
